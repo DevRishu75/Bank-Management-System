@@ -1,6 +1,6 @@
 # Bank-Management-System
 A bank management system project using my DSA knowledge.
-# 🏦 Bank Management System (C++)
+#  Bank Management System (C++)
 
 A **Bank Management System** implemented in **C++** demonstrating strong understanding of **Object-Oriented Programming (OOP)** and **Data Structures & Algorithms (DSA)** concepts.
 
@@ -8,7 +8,7 @@ This project simulates basic banking operations such as **creating accounts, dep
 
 ---
 
-## 📌 Features
+##  Features
 
 * Create **Savings Account**
 * Create **Current Account**
@@ -23,7 +23,7 @@ This project simulates basic banking operations such as **creating accounts, dep
 
 ---
 
-## 🧠 Concepts Used
+##  Concepts Used
 
 ### Object-Oriented Programming
 
@@ -42,7 +42,7 @@ This project simulates basic banking operations such as **creating accounts, dep
 
 ---
 
-## 🏗 Project Structure
+##  Project Structure
 
 ```
 BankManagementSystem
@@ -57,14 +57,14 @@ BankManagementSystem
 
 ### File Description
 
-| File               | Purpose                                            |
-| ------------------ | -------------------------------------------------- |
-| `main.cpp`         | Menu driven program and entry point                |
-| `Account.h`        | Base class containing common account functionality |
-| `SavingAccount.h`  | Derived class for savings account with interest    |
-| `CurrentAccount.h` | Derived class for current account with overdraft   |
-| `BankSystem.h`     | Bank management class declaration                  |
-| `BankSystem.cpp`   | Implementation of banking operations               |
+| File               | Purpose                                            
+| 
+| `main.cpp`         | Menu driven program and entry point                
+| `Account.h`        | Base class containing common account functionality 
+| `SavingAccount.h`  | Derived class for savings account with interest    
+| `CurrentAccount.h` | Derived class for current account with overdraft   
+| `BankSystem.h`     | Bank management class declaration                  
+| `BankSystem.cpp`   | Implementation of banking operations               
 
 ---
 
