@@ -73,7 +73,7 @@ BankManagementSystem
 ### 1️⃣ Clone the repository
 
 ```
-git clone https://github.com/yourusername/BankManagementSystem.git
+git clone https://github.com/DevRishu75/Bank-Management-System.git
 ```
 
 ### 2️⃣ Navigate to project folder
